@@ -1,0 +1,17 @@
+{
+  "name": "sec-authorization-idor-bfla-fix",
+  "displayName": "Eliminating Broken Object-Level Authorization (IDOR and BFLA) (Loại bỏ lỗ hổng phân quyền IDOR và BFLA trên Backend)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-authorization-idor-bfla-fix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Eliminating Broken Object-Level Authorization (IDOR and BFLA) | Loại bỏ lỗ hổng phân quyền IDOR và BFLA trên Backend - Phát hiện và khắc phục triệt để lỗ hổng Insecure Direct Object",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-authorization-idor-bfla-fix (Loại bỏ lỗ hổng phân quyền IDOR và BFLA trên Backend) to my current task",
+    "Validate inputs and checklist for sec-authorization-idor-bfla-fix"
+  ]
+}
